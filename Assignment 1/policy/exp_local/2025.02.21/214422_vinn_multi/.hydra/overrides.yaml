@@ -1,0 +1,3 @@
+- agent=vinn
+- dataset_type=multimodal
+- experiment=vinn_multi
